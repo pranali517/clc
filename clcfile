@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Simple Webpage</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f3f4f6;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #4f46e5;
+      color: white;
+      padding: 20px;
+      font-size: 24px;
+    }
+    main {
+      padding: 30px;
+    }
+    footer {
+      background-color: #4f46e5;
+      color: white;
+      padding: 10px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+    a {
+      color: #4f46e5;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>🌐 Welcome to My Webpage</header>
+
+  <main>
+    <h1>Hello, GitHub!</h1>
+    <p>This is a simple HTML page you can upload to your GitHub repository.</p>
+    <p>Created with ❤️ using HTML and CSS.</p>
+    <a href="https://github.com/">Visit My GitHub Profile</a>
+  </main>
+
+  <footer>
+    &copy; 2025 My Simple Webpage | All Rights Reserved
+  </footer>
+</body>
+</html>
